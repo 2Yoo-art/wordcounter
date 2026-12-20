@@ -1,0 +1,13 @@
+﻿A programmer writes code every day.
+Every day a programmer reads code and writes code.
+Reading code is a skill. Writing code is a skill.
+A good programmer tests the code before every commit.
+The compiler reads the code, the linker links the code, and the shell runs the program.
+The kernel gives the program memory and time.
+A process is a program in memory.
+Every process has a file descriptor table, and every table starts with three file descriptors.
+The three file descriptors are stdin, stdout, and stderr.
+When a process forks, the kernel copies the table.
+When a process calls exec, the kernel loads a new program and keeps the table.
+The pipe connects two processes. The pipe is a queue in the kernel.
+Read the manual, write a test, and run the program again.
